@@ -1,0 +1,108 @@
+[0.631s] [34mcolcon[0m [1;30mDEBUG[0m [32mCommand line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'car_model_pkg'][0m
+[0.632s] [34mcolcon[0m [1;30mDEBUG[0m [32mParsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['car_model_pkg'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x78096a51cb20>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x78096a645b40>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x78096a645b40>>, mixin_verb=('build',))[0m
+[2.315s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(colcon_meta) check parameters
+[2.315s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) check parameters
+[2.315s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) check parameters
+[2.315s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) check parameters
+[2.315s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(colcon_meta) discover
+[2.315s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) discover
+[2.316s] [34mcolcon.colcon_core.package_discovery[0m [1;30mINFO[0m Crawling recursively for packages in '/home/surendra/ros2_ws/src/car_model_pkg'
+[2.316s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['ignore', 'ignore_ament_install']
+[2.317s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ignore'
+[2.318s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ignore_ament_install'
+[2.318s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['colcon_pkg']
+[2.318s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'colcon_pkg'
+[2.318s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['colcon_meta']
+[2.318s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'colcon_meta'
+[2.318s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['ros']
+[2.318s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ros'
+[2.415s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage '.' with type 'ros.ament_cmake' and name 'car_model_pkg'[0m
+[2.417s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) using defaults
+[2.419s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) discover
+[2.419s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) using defaults
+[2.419s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) discover
+[2.419s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) using defaults
+[2.513s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(prefix_path) check parameters
+[2.513s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(prefix_path) discover
+[2.540s] [34mcolcon.colcon_installed_package_information.package_discovery[0m [1;30mDEBUG[0m [32mFound 1 installed packages in /home/surendra/ros2_ws/install[0m
+[2.550s] [34mcolcon.colcon_installed_package_information.package_discovery[0m [1;30mDEBUG[0m [32mFound 425 installed packages in /opt/ros/humble[0m
+[2.555s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(prefix_path) using defaults
+[3.258s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'car_model_pkg' build argument 'cmake_args' from command line to 'None'
+[3.258s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'car_model_pkg' build argument 'cmake_target' from command line to 'None'
+[3.258s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'car_model_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[3.258s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'car_model_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[3.258s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'car_model_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[3.258s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'car_model_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[3.258s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'car_model_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[3.258s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'car_model_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[3.258s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'car_model_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[3.258s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'car_model_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/surendra/ros2_ws/src/car_model_pkg/build/car_model_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg', 'merge_install': False, 'path': '/home/surendra/ros2_ws/src/car_model_pkg', 'symlink_install': False, 'test_result_base': None}[0m
+[3.258s] [34mcolcon.colcon_core.executor[0m [1;30mINFO[0m Executing jobs using 'parallel' executor
+[3.269s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mrun_until_complete[0m
+[3.270s] [34mcolcon.colcon_ros.task.ament_cmake.build[0m [1;30mINFO[0m Building ROS package in '/home/surendra/ros2_ws/src/car_model_pkg' with build type 'ament_cmake'
+[3.271s] [34mcolcon.colcon_cmake.task.cmake.build[0m [1;30mINFO[0m Building CMake package in '/home/surendra/ros2_ws/src/car_model_pkg'
+[3.298s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[3.298s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.298s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[3.360s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/surendra/ros2_ws/src/car_model_pkg/build/car_model_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/surendra/ros2_ws/src/car_model_pkg -DCMAKE_INSTALL_PREFIX=/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg[0m
+[15.202s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/surendra/ros2_ws/src/car_model_pkg/build/car_model_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/surendra/ros2_ws/src/car_model_pkg -DCMAKE_INSTALL_PREFIX=/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg[0m
+[15.207s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/surendra/ros2_ws/src/car_model_pkg/build/car_model_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/surendra/ros2_ws/src/car_model_pkg/build/car_model_pkg -- -j4 -l4[0m
+[49.693s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/surendra/ros2_ws/src/car_model_pkg/build/car_model_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/surendra/ros2_ws/src/car_model_pkg/build/car_model_pkg -- -j4 -l4[0m
+[49.785s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/surendra/ros2_ws/src/car_model_pkg/build/car_model_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/surendra/ros2_ws/src/car_model_pkg/build/car_model_pkg[0m
+[49.893s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(car_model_pkg)
+[49.900s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/surendra/ros2_ws/src/car_model_pkg/build/car_model_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/surendra/ros2_ws/src/car_model_pkg/build/car_model_pkg[0m
+[49.937s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg' for CMake module files
+[49.940s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg' for CMake config files
+[49.942s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('car_model_pkg', 'cmake_prefix_path')
+[49.943s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg/hook/cmake_prefix_path.ps1'
+[49.956s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg/hook/cmake_prefix_path.dsv'
+[49.959s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg/hook/cmake_prefix_path.sh'
+[49.962s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/lib'
+[49.963s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/bin'
+[49.963s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/lib/pkgconfig/car_model_pkg.pc'
+[49.965s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/lib/python3.10/site-packages'
+[49.965s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/bin'
+[49.966s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg/package.ps1'
+[49.969s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg/package.dsv'
+[49.971s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg/package.sh'
+[49.974s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg/package.bash'
+[49.976s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg/package.zsh'
+[49.980s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/colcon-core/packages/car_model_pkg)
+[49.989s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(car_model_pkg)
+[49.989s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg' for CMake module files
+[49.990s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg' for CMake config files
+[49.990s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('car_model_pkg', 'cmake_prefix_path')
+[49.991s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg/hook/cmake_prefix_path.ps1'
+[49.992s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg/hook/cmake_prefix_path.dsv'
+[49.993s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg/hook/cmake_prefix_path.sh'
+[49.995s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/lib'
+[49.995s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/bin'
+[49.995s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/lib/pkgconfig/car_model_pkg.pc'
+[49.995s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/lib/python3.10/site-packages'
+[49.996s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/bin'
+[49.996s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg/package.ps1'
+[49.997s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg/package.dsv'
+[49.999s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg/package.sh'
+[50.000s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg/package.bash'
+[50.001s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg/package.zsh'
+[50.003s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/colcon-core/packages/car_model_pkg)
+[50.005s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mclosing loop[0m
+[50.007s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mloop closed[0m
+[50.008s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mrun_until_complete finished with '0'[0m
+[50.009s] [34mcolcon.colcon_core.event_reactor[0m [1;30mDEBUG[0m [32mjoining thread[0m
+[50.155s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[50.155s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[50.155s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[50.156s] [34mcolcon.colcon_notification.desktop_notification[0m [1;30mINFO[0m Sending desktop notification using 'notify2'
+[50.162s] [34mcolcon.colcon_notification.desktop_notification.notify2[0m [1;30mDEBUG[0m [32mFailed to initialize notify2: org.freedesktop.DBus.Error.FileNotFound: Failed to connect to socket /run/user/1000/bus: No such file or directory[0m
+[50.163s] [34mcolcon.colcon_core.event_reactor[0m [1;30mDEBUG[0m [32mjoined thread[0m
+[50.164s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/surendra/ros2_ws/src/car_model_pkg/install/local_setup.ps1'
+[50.168s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix util module '/home/surendra/ros2_ws/src/car_model_pkg/install/_local_setup_util_ps1.py'
+[50.175s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/surendra/ros2_ws/src/car_model_pkg/install/setup.ps1'
+[50.183s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/surendra/ros2_ws/src/car_model_pkg/install/local_setup.sh'
+[50.192s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix util module '/home/surendra/ros2_ws/src/car_model_pkg/install/_local_setup_util_sh.py'
+[50.194s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/surendra/ros2_ws/src/car_model_pkg/install/setup.sh'
+[50.200s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/surendra/ros2_ws/src/car_model_pkg/install/local_setup.bash'
+[50.203s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/surendra/ros2_ws/src/car_model_pkg/install/setup.bash'
+[50.209s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/surendra/ros2_ws/src/car_model_pkg/install/local_setup.zsh'
+[50.213s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/surendra/ros2_ws/src/car_model_pkg/install/setup.zsh'

@@ -1,0 +1,579 @@
+[0.000000] (-) TimerEvent: {}
+[0.004682] (car_model_pkg) JobQueued: {'identifier': 'car_model_pkg', 'dependencies': OrderedDict()}
+[0.008151] (car_model_pkg) JobStarted: {'identifier': 'car_model_pkg'}
+[0.062581] (car_model_pkg) JobProgress: {'identifier': 'car_model_pkg', 'progress': 'cmake'}
+[0.074912] (car_model_pkg) Command: {'cmd': ['/usr/bin/cmake', '/home/surendra/ros2_ws/src/car_model_pkg', '-DCMAKE_INSTALL_PREFIX=/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg'], 'cwd': '/home/surendra/ros2_ws/src/car_model_pkg/build/car_model_pkg', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('SVGA_VGPU10', '0'), ('USER', 'surendra'), ('GIT_ASKPASS', '/home/surendra/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/surendra'), ('OLDPWD', '/home/surendra/ros2_ws'), ('TERM_PROGRAM_VERSION', '1.108.2'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-956f3345-befe-4468-a757-5534cac2f5ca.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/surendra/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/surendra/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/surendra/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/surendra/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'surendra'), ('NAME', 'surendra'), ('WSL_INTEROP', '/run/WSL/422_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/surendra/.local/bin:/opt/ros/humble/bin:/home/surendra/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/surendra/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/surendra/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Users/dazai/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/dazai/AppData/Local/Programs/Microsoft VS Code/bin:/home/surendra/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/surendra/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-a73a50e5b27517c7.txt'), ('LANG', 'C.UTF-8'), ('PYTHONSTARTUP', '/home/surendra/.vscode-server/data/User/workspaceStorage/6b0ee55e40be81ada2a5ac885dc4f6c7/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-e05d0a1cd4.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/surendra/ros2_ws/install/car_model_pkg:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GZ_VERSION', 'fortress'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/surendra/ros2_ws/src/car_model_pkg/build/car_model_pkg'), ('MESA_GL_VERSION_OVERRIDE', '3.3'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/surendra/ros2_ws/install/car_model_pkg:/opt/ros/humble'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up')]), 'shell': False}
+[0.097756] (-) TimerEvent: {}
+[0.198324] (-) TimerEvent: {}
+[0.299776] (-) TimerEvent: {}
+[0.400354] (-) TimerEvent: {}
+[0.501574] (-) TimerEvent: {}
+[0.602600] (-) TimerEvent: {}
+[0.704282] (-) TimerEvent: {}
+[0.805530] (-) TimerEvent: {}
+[0.906043] (-) TimerEvent: {}
+[1.006599] (-) TimerEvent: {}
+[1.107323] (-) TimerEvent: {}
+[1.208172] (-) TimerEvent: {}
+[1.308976] (-) TimerEvent: {}
+[1.313898] (car_model_pkg) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[1.409293] (-) TimerEvent: {}
+[1.509976] (-) TimerEvent: {}
+[1.610827] (-) TimerEvent: {}
+[1.711738] (-) TimerEvent: {}
+[1.813046] (-) TimerEvent: {}
+[1.914137] (-) TimerEvent: {}
+[2.014802] (-) TimerEvent: {}
+[2.115523] (car_model_pkg) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[2.115825] (-) TimerEvent: {}
+[2.216386] (-) TimerEvent: {}
+[2.317558] (-) TimerEvent: {}
+[2.321159] (car_model_pkg) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[2.417734] (-) TimerEvent: {}
+[2.518298] (-) TimerEvent: {}
+[2.565034] (car_model_pkg) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[2.575639] (car_model_pkg) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[2.577000] (car_model_pkg) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[2.579666] (car_model_pkg) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[2.589050] (car_model_pkg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[2.618617] (-) TimerEvent: {}
+[2.719317] (-) TimerEvent: {}
+[2.820519] (-) TimerEvent: {}
+[2.830587] (car_model_pkg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[2.844956] (car_model_pkg) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[2.845531] (car_model_pkg) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[2.846329] (car_model_pkg) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[2.920199] (car_model_pkg) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[2.920550] (-) TimerEvent: {}
+[3.021719] (-) TimerEvent: {}
+[3.122488] (-) TimerEvent: {}
+[3.223166] (-) TimerEvent: {}
+[3.285435] (car_model_pkg) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[3.323463] (-) TimerEvent: {}
+[3.424187] (-) TimerEvent: {}
+[3.524815] (-) TimerEvent: {}
+[3.603801] (car_model_pkg) StdoutLine: {'line': b'-- Found rclcpp: 16.0.17 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[3.625938] (-) TimerEvent: {}
+[3.726953] (-) TimerEvent: {}
+[3.828315] (-) TimerEvent: {}
+[3.929774] (-) TimerEvent: {}
+[3.981434] (car_model_pkg) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[4.022478] (car_model_pkg) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[4.030313] (-) TimerEvent: {}
+[4.086149] (car_model_pkg) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[4.130919] (-) TimerEvent: {}
+[4.133358] (car_model_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[4.196177] (car_model_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[4.231766] (-) TimerEvent: {}
+[4.332408] (-) TimerEvent: {}
+[4.386308] (car_model_pkg) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[4.399107] (car_model_pkg) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[4.433504] (-) TimerEvent: {}
+[4.534135] (-) TimerEvent: {}
+[4.634710] (-) TimerEvent: {}
+[4.735373] (-) TimerEvent: {}
+[4.841778] (-) TimerEvent: {}
+[4.945150] (-) TimerEvent: {}
+[5.047373] (-) TimerEvent: {}
+[5.148014] (-) TimerEvent: {}
+[5.249313] (-) TimerEvent: {}
+[5.349900] (-) TimerEvent: {}
+[5.450625] (-) TimerEvent: {}
+[5.557670] (-) TimerEvent: {}
+[5.658439] (-) TimerEvent: {}
+[5.759246] (-) TimerEvent: {}
+[5.860471] (-) TimerEvent: {}
+[5.961280] (-) TimerEvent: {}
+[6.061909] (-) TimerEvent: {}
+[6.067989] (car_model_pkg) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[6.162332] (-) TimerEvent: {}
+[6.263211] (-) TimerEvent: {}
+[6.363976] (-) TimerEvent: {}
+[6.465297] (-) TimerEvent: {}
+[6.566087] (-) TimerEvent: {}
+[6.666712] (-) TimerEvent: {}
+[6.767396] (-) TimerEvent: {}
+[6.868711] (-) TimerEvent: {}
+[6.969379] (-) TimerEvent: {}
+[7.069921] (-) TimerEvent: {}
+[7.076126] (car_model_pkg) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[7.170318] (-) TimerEvent: {}
+[7.270947] (-) TimerEvent: {}
+[7.371657] (-) TimerEvent: {}
+[7.472454] (-) TimerEvent: {}
+[7.573390] (-) TimerEvent: {}
+[7.674164] (-) TimerEvent: {}
+[7.775617] (-) TimerEvent: {}
+[7.877773] (-) TimerEvent: {}
+[7.978303] (-) TimerEvent: {}
+[8.078941] (-) TimerEvent: {}
+[8.180838] (-) TimerEvent: {}
+[8.285794] (-) TimerEvent: {}
+[8.386343] (-) TimerEvent: {}
+[8.486856] (-) TimerEvent: {}
+[8.587368] (-) TimerEvent: {}
+[8.687985] (-) TimerEvent: {}
+[8.740502] (car_model_pkg) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[8.788455] (car_model_pkg) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[8.788677] (-) TimerEvent: {}
+[8.891822] (-) TimerEvent: {}
+[8.992415] (-) TimerEvent: {}
+[9.093064] (-) TimerEvent: {}
+[9.098364] (car_model_pkg) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[9.099750] (car_model_pkg) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[9.193281] (-) TimerEvent: {}
+[9.293872] (-) TimerEvent: {}
+[9.377518] (car_model_pkg) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[9.379705] (car_model_pkg) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[9.394134] (-) TimerEvent: {}
+[9.494852] (-) TimerEvent: {}
+[9.595532] (-) TimerEvent: {}
+[9.621535] (car_model_pkg) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[9.680642] (car_model_pkg) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[9.695895] (-) TimerEvent: {}
+[9.741234] (car_model_pkg) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[9.796266] (-) TimerEvent: {}
+[9.839189] (car_model_pkg) StdoutLine: {'line': b'-- Found tf2: 0.25.18 (/opt/ros/humble/share/tf2/cmake)\n'}
+[9.883889] (car_model_pkg) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.18 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[9.896585] (-) TimerEvent: {}
+[9.997194] (-) TimerEvent: {}
+[10.097812] (-) TimerEvent: {}
+[10.198422] (-) TimerEvent: {}
+[10.227204] (car_model_pkg) StdoutLine: {'line': b'-- Found urdf: 2.6.1 (/opt/ros/humble/share/urdf/cmake)\n'}
+[10.298714] (-) TimerEvent: {}
+[10.399437] (-) TimerEvent: {}
+[10.500092] (-) TimerEvent: {}
+[10.600904] (-) TimerEvent: {}
+[10.701767] (-) TimerEvent: {}
+[10.802546] (-) TimerEvent: {}
+[10.903235] (-) TimerEvent: {}
+[11.004295] (-) TimerEvent: {}
+[11.105133] (-) TimerEvent: {}
+[11.206022] (-) TimerEvent: {}
+[11.281771] (car_model_pkg) StdoutLine: {'line': b'-- Found xacro: 2.1.1 (/opt/ros/humble/share/xacro/cmake)\n'}
+[11.293273] (car_model_pkg) StdoutLine: {'line': b'-- Found robot_state_publisher: 3.0.3 (/opt/ros/humble/share/robot_state_publisher/cmake)\n'}
+[11.306432] (-) TimerEvent: {}
+[11.364262] (car_model_pkg) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[11.369206] (car_model_pkg) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[11.369761] (car_model_pkg) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[11.402365] (car_model_pkg) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[11.406690] (-) TimerEvent: {}
+[11.508971] (-) TimerEvent: {}
+[11.609533] (-) TimerEvent: {}
+[11.710045] (-) TimerEvent: {}
+[11.732791] (car_model_pkg) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[11.734457] (car_model_pkg) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[11.734902] (car_model_pkg) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[11.742212] (car_model_pkg) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[11.752402] (car_model_pkg) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[11.757338] (car_model_pkg) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[11.784290] (car_model_pkg) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[11.784917] (car_model_pkg) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[11.792181] (car_model_pkg) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[11.798691] (car_model_pkg) StdoutLine: {'line': b'-- Configuring done\n'}
+[11.810326] (-) TimerEvent: {}
+[11.885489] (car_model_pkg) StdoutLine: {'line': b'-- Generating done\n'}
+[11.905196] (car_model_pkg) StdoutLine: {'line': b'-- Build files have been written to: /home/surendra/ros2_ws/src/car_model_pkg/build/car_model_pkg\n'}
+[11.910740] (-) TimerEvent: {}
+[11.937694] (car_model_pkg) CommandEnded: {'returncode': 0}
+[11.939332] (car_model_pkg) JobProgress: {'identifier': 'car_model_pkg', 'progress': 'build'}
+[11.942261] (car_model_pkg) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/surendra/ros2_ws/src/car_model_pkg/build/car_model_pkg', '--', '-j4', '-l4'], 'cwd': '/home/surendra/ros2_ws/src/car_model_pkg/build/car_model_pkg', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('SVGA_VGPU10', '0'), ('USER', 'surendra'), ('GIT_ASKPASS', '/home/surendra/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/surendra'), ('OLDPWD', '/home/surendra/ros2_ws'), ('TERM_PROGRAM_VERSION', '1.108.2'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-956f3345-befe-4468-a757-5534cac2f5ca.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/surendra/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/surendra/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/surendra/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/surendra/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'surendra'), ('NAME', 'surendra'), ('WSL_INTEROP', '/run/WSL/422_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/surendra/.local/bin:/opt/ros/humble/bin:/home/surendra/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/surendra/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/surendra/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Users/dazai/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/dazai/AppData/Local/Programs/Microsoft VS Code/bin:/home/surendra/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/surendra/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-a73a50e5b27517c7.txt'), ('LANG', 'C.UTF-8'), ('PYTHONSTARTUP', '/home/surendra/.vscode-server/data/User/workspaceStorage/6b0ee55e40be81ada2a5ac885dc4f6c7/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-e05d0a1cd4.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/surendra/ros2_ws/install/car_model_pkg:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GZ_VERSION', 'fortress'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/surendra/ros2_ws/src/car_model_pkg/build/car_model_pkg'), ('MESA_GL_VERSION_OVERRIDE', '3.3'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/surendra/ros2_ws/install/car_model_pkg:/opt/ros/humble'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up')]), 'shell': False}
+[12.011139] (-) TimerEvent: {}
+[12.092722] (car_model_pkg) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/car_node.dir/src/car_node.cpp.o\x1b[0m\n'}
+[12.105836] (car_model_pkg) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/controller_node.dir/src/controller_node.cpp.o\x1b[0m\n'}
+[12.111493] (-) TimerEvent: {}
+[12.213049] (-) TimerEvent: {}
+[12.313797] (-) TimerEvent: {}
+[12.414991] (-) TimerEvent: {}
+[12.515627] (-) TimerEvent: {}
+[12.617388] (-) TimerEvent: {}
+[12.718021] (-) TimerEvent: {}
+[12.819008] (-) TimerEvent: {}
+[12.919551] (-) TimerEvent: {}
+[13.020228] (-) TimerEvent: {}
+[13.120991] (-) TimerEvent: {}
+[13.222179] (-) TimerEvent: {}
+[13.322846] (-) TimerEvent: {}
+[13.423803] (-) TimerEvent: {}
+[13.526122] (-) TimerEvent: {}
+[13.626796] (-) TimerEvent: {}
+[13.727757] (-) TimerEvent: {}
+[13.828514] (-) TimerEvent: {}
+[13.929994] (-) TimerEvent: {}
+[14.030874] (-) TimerEvent: {}
+[14.132306] (-) TimerEvent: {}
+[14.233524] (-) TimerEvent: {}
+[14.334375] (-) TimerEvent: {}
+[14.435261] (-) TimerEvent: {}
+[14.535869] (-) TimerEvent: {}
+[14.640341] (-) TimerEvent: {}
+[14.742216] (-) TimerEvent: {}
+[14.847566] (-) TimerEvent: {}
+[14.950333] (-) TimerEvent: {}
+[15.051579] (-) TimerEvent: {}
+[15.152179] (-) TimerEvent: {}
+[15.252943] (-) TimerEvent: {}
+[15.355048] (-) TimerEvent: {}
+[15.456091] (-) TimerEvent: {}
+[15.557825] (-) TimerEvent: {}
+[15.658582] (-) TimerEvent: {}
+[15.759225] (-) TimerEvent: {}
+[15.859890] (-) TimerEvent: {}
+[15.972508] (-) TimerEvent: {}
+[16.073256] (-) TimerEvent: {}
+[16.174098] (-) TimerEvent: {}
+[16.275590] (-) TimerEvent: {}
+[16.376514] (-) TimerEvent: {}
+[16.477735] (-) TimerEvent: {}
+[16.578592] (-) TimerEvent: {}
+[16.690039] (-) TimerEvent: {}
+[16.790934] (-) TimerEvent: {}
+[16.893342] (-) TimerEvent: {}
+[16.994212] (-) TimerEvent: {}
+[17.094929] (-) TimerEvent: {}
+[17.195853] (-) TimerEvent: {}
+[17.297709] (-) TimerEvent: {}
+[17.399434] (-) TimerEvent: {}
+[17.502095] (-) TimerEvent: {}
+[17.604071] (-) TimerEvent: {}
+[17.705175] (-) TimerEvent: {}
+[17.806171] (-) TimerEvent: {}
+[17.906764] (-) TimerEvent: {}
+[18.008286] (-) TimerEvent: {}
+[18.110448] (-) TimerEvent: {}
+[18.212037] (-) TimerEvent: {}
+[18.313890] (-) TimerEvent: {}
+[18.414419] (-) TimerEvent: {}
+[18.516659] (-) TimerEvent: {}
+[18.618739] (-) TimerEvent: {}
+[18.719623] (-) TimerEvent: {}
+[18.821347] (-) TimerEvent: {}
+[18.922163] (-) TimerEvent: {}
+[19.023172] (-) TimerEvent: {}
+[19.124115] (-) TimerEvent: {}
+[19.226135] (-) TimerEvent: {}
+[19.326994] (-) TimerEvent: {}
+[19.429050] (-) TimerEvent: {}
+[19.529995] (-) TimerEvent: {}
+[19.630956] (-) TimerEvent: {}
+[19.732102] (-) TimerEvent: {}
+[19.834516] (-) TimerEvent: {}
+[19.935309] (-) TimerEvent: {}
+[20.036983] (-) TimerEvent: {}
+[20.138000] (-) TimerEvent: {}
+[20.239850] (-) TimerEvent: {}
+[20.341454] (-) TimerEvent: {}
+[20.442406] (-) TimerEvent: {}
+[20.544004] (-) TimerEvent: {}
+[20.645370] (-) TimerEvent: {}
+[20.747237] (-) TimerEvent: {}
+[20.849186] (-) TimerEvent: {}
+[20.950434] (-) TimerEvent: {}
+[21.052046] (-) TimerEvent: {}
+[21.153547] (-) TimerEvent: {}
+[21.254817] (-) TimerEvent: {}
+[21.356578] (-) TimerEvent: {}
+[21.458551] (-) TimerEvent: {}
+[21.560267] (-) TimerEvent: {}
+[21.661115] (-) TimerEvent: {}
+[21.763387] (-) TimerEvent: {}
+[21.865496] (-) TimerEvent: {}
+[21.967043] (-) TimerEvent: {}
+[22.067920] (-) TimerEvent: {}
+[22.168710] (-) TimerEvent: {}
+[22.271053] (-) TimerEvent: {}
+[22.372057] (-) TimerEvent: {}
+[22.473872] (-) TimerEvent: {}
+[22.575663] (-) TimerEvent: {}
+[22.677483] (-) TimerEvent: {}
+[22.779690] (-) TimerEvent: {}
+[22.880787] (-) TimerEvent: {}
+[22.982524] (-) TimerEvent: {}
+[23.084522] (-) TimerEvent: {}
+[23.187718] (-) TimerEvent: {}
+[23.289131] (-) TimerEvent: {}
+[23.390580] (-) TimerEvent: {}
+[23.491221] (-) TimerEvent: {}
+[23.592667] (-) TimerEvent: {}
+[24.037795] (-) TimerEvent: {}
+[24.141198] (-) TimerEvent: {}
+[24.242443] (-) TimerEvent: {}
+[24.345256] (-) TimerEvent: {}
+[24.446001] (-) TimerEvent: {}
+[24.547419] (-) TimerEvent: {}
+[24.648879] (-) TimerEvent: {}
+[24.750323] (-) TimerEvent: {}
+[24.851259] (-) TimerEvent: {}
+[24.953307] (-) TimerEvent: {}
+[25.054624] (-) TimerEvent: {}
+[25.159723] (-) TimerEvent: {}
+[25.260692] (-) TimerEvent: {}
+[25.364524] (-) TimerEvent: {}
+[25.466549] (-) TimerEvent: {}
+[25.568437] (-) TimerEvent: {}
+[25.669337] (-) TimerEvent: {}
+[25.771009] (-) TimerEvent: {}
+[25.871582] (-) TimerEvent: {}
+[25.973833] (-) TimerEvent: {}
+[26.075397] (-) TimerEvent: {}
+[26.176243] (-) TimerEvent: {}
+[26.277609] (-) TimerEvent: {}
+[26.379667] (-) TimerEvent: {}
+[26.481084] (-) TimerEvent: {}
+[26.581841] (-) TimerEvent: {}
+[26.683457] (-) TimerEvent: {}
+[26.785168] (-) TimerEvent: {}
+[26.886700] (-) TimerEvent: {}
+[26.988746] (-) TimerEvent: {}
+[27.090344] (-) TimerEvent: {}
+[27.191879] (-) TimerEvent: {}
+[27.293593] (-) TimerEvent: {}
+[27.395225] (-) TimerEvent: {}
+[27.496439] (-) TimerEvent: {}
+[27.597222] (-) TimerEvent: {}
+[27.699195] (-) TimerEvent: {}
+[27.801493] (-) TimerEvent: {}
+[27.902319] (-) TimerEvent: {}
+[28.002980] (-) TimerEvent: {}
+[28.103672] (-) TimerEvent: {}
+[28.204338] (-) TimerEvent: {}
+[28.306394] (-) TimerEvent: {}
+[28.408049] (-) TimerEvent: {}
+[28.510690] (-) TimerEvent: {}
+[28.611463] (-) TimerEvent: {}
+[28.713238] (-) TimerEvent: {}
+[28.814310] (-) TimerEvent: {}
+[28.922461] (-) TimerEvent: {}
+[28.925854] (car_model_pkg) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX executable car_node\x1b[0m\n'}
+[29.021773] (-) TimerEvent: {}
+[29.122572] (-) TimerEvent: {}
+[29.223737] (-) TimerEvent: {}
+[29.324584] (-) TimerEvent: {}
+[29.433123] (-) TimerEvent: {}
+[29.533917] (-) TimerEvent: {}
+[29.635008] (-) TimerEvent: {}
+[29.897561] (-) TimerEvent: {}
+[30.012564] (-) TimerEvent: {}
+[30.143154] (-) TimerEvent: {}
+[30.296151] (-) TimerEvent: {}
+[30.401325] (-) TimerEvent: {}
+[30.525567] (-) TimerEvent: {}
+[30.630053] (-) TimerEvent: {}
+[30.730697] (-) TimerEvent: {}
+[30.832774] (-) TimerEvent: {}
+[30.846599] (car_model_pkg) StdoutLine: {'line': b'[ 75%] Built target car_node\n'}
+[30.934288] (-) TimerEvent: {}
+[31.040011] (-) TimerEvent: {}
+[31.140859] (-) TimerEvent: {}
+[31.243000] (-) TimerEvent: {}
+[31.343839] (-) TimerEvent: {}
+[31.445749] (-) TimerEvent: {}
+[31.546529] (-) TimerEvent: {}
+[31.648475] (-) TimerEvent: {}
+[31.750545] (-) TimerEvent: {}
+[31.851303] (-) TimerEvent: {}
+[31.952737] (-) TimerEvent: {}
+[32.054856] (-) TimerEvent: {}
+[32.159920] (-) TimerEvent: {}
+[32.263829] (-) TimerEvent: {}
+[32.364881] (-) TimerEvent: {}
+[32.469619] (-) TimerEvent: {}
+[32.574682] (-) TimerEvent: {}
+[32.676798] (-) TimerEvent: {}
+[32.777637] (-) TimerEvent: {}
+[32.878829] (-) TimerEvent: {}
+[32.980346] (-) TimerEvent: {}
+[33.082435] (-) TimerEvent: {}
+[33.183046] (-) TimerEvent: {}
+[33.285008] (-) TimerEvent: {}
+[33.386605] (-) TimerEvent: {}
+[33.487196] (-) TimerEvent: {}
+[33.589267] (-) TimerEvent: {}
+[33.691311] (-) TimerEvent: {}
+[33.792782] (-) TimerEvent: {}
+[33.893466] (-) TimerEvent: {}
+[33.995044] (-) TimerEvent: {}
+[34.096747] (-) TimerEvent: {}
+[34.197339] (-) TimerEvent: {}
+[34.299288] (-) TimerEvent: {}
+[34.400990] (-) TimerEvent: {}
+[34.501429] (-) TimerEvent: {}
+[34.602663] (-) TimerEvent: {}
+[34.704857] (-) TimerEvent: {}
+[34.939544] (-) TimerEvent: {}
+[35.043825] (-) TimerEvent: {}
+[35.147528] (-) TimerEvent: {}
+[35.250846] (-) TimerEvent: {}
+[35.351499] (-) TimerEvent: {}
+[35.452375] (-) TimerEvent: {}
+[35.553183] (-) TimerEvent: {}
+[35.654730] (-) TimerEvent: {}
+[35.755367] (-) TimerEvent: {}
+[35.856065] (-) TimerEvent: {}
+[35.957581] (-) TimerEvent: {}
+[36.058245] (-) TimerEvent: {}
+[36.160142] (-) TimerEvent: {}
+[36.260841] (-) TimerEvent: {}
+[36.361944] (-) TimerEvent: {}
+[36.466849] (-) TimerEvent: {}
+[36.568696] (-) TimerEvent: {}
+[36.670836] (-) TimerEvent: {}
+[36.772654] (-) TimerEvent: {}
+[36.873346] (-) TimerEvent: {}
+[36.975549] (-) TimerEvent: {}
+[37.077450] (-) TimerEvent: {}
+[37.179307] (-) TimerEvent: {}
+[37.281079] (-) TimerEvent: {}
+[37.382744] (-) TimerEvent: {}
+[37.484250] (-) TimerEvent: {}
+[37.585035] (-) TimerEvent: {}
+[37.686983] (-) TimerEvent: {}
+[37.788362] (-) TimerEvent: {}
+[37.889989] (-) TimerEvent: {}
+[37.991331] (-) TimerEvent: {}
+[38.093334] (-) TimerEvent: {}
+[38.193891] (-) TimerEvent: {}
+[38.295774] (-) TimerEvent: {}
+[38.397137] (-) TimerEvent: {}
+[38.497652] (-) TimerEvent: {}
+[38.599395] (-) TimerEvent: {}
+[38.701416] (-) TimerEvent: {}
+[38.803305] (-) TimerEvent: {}
+[38.904704] (-) TimerEvent: {}
+[39.006412] (-) TimerEvent: {}
+[39.108510] (-) TimerEvent: {}
+[39.209981] (-) TimerEvent: {}
+[39.311885] (-) TimerEvent: {}
+[39.413129] (-) TimerEvent: {}
+[39.513641] (-) TimerEvent: {}
+[39.615283] (-) TimerEvent: {}
+[39.717445] (-) TimerEvent: {}
+[39.819601] (-) TimerEvent: {}
+[39.920676] (-) TimerEvent: {}
+[40.022672] (-) TimerEvent: {}
+[40.125945] (-) TimerEvent: {}
+[40.227552] (-) TimerEvent: {}
+[40.329003] (-) TimerEvent: {}
+[40.429896] (-) TimerEvent: {}
+[40.531777] (-) TimerEvent: {}
+[40.633542] (-) TimerEvent: {}
+[40.735266] (-) TimerEvent: {}
+[40.837079] (-) TimerEvent: {}
+[40.937664] (-) TimerEvent: {}
+[41.039955] (-) TimerEvent: {}
+[41.142075] (-) TimerEvent: {}
+[41.243825] (-) TimerEvent: {}
+[41.345456] (-) TimerEvent: {}
+[41.446032] (-) TimerEvent: {}
+[41.546814] (-) TimerEvent: {}
+[41.649031] (-) TimerEvent: {}
+[41.750760] (-) TimerEvent: {}
+[41.852440] (-) TimerEvent: {}
+[41.953767] (-) TimerEvent: {}
+[42.054355] (-) TimerEvent: {}
+[42.156261] (-) TimerEvent: {}
+[42.258024] (-) TimerEvent: {}
+[42.359854] (-) TimerEvent: {}
+[42.461476] (-) TimerEvent: {}
+[42.563545] (-) TimerEvent: {}
+[42.665746] (-) TimerEvent: {}
+[42.767710] (-) TimerEvent: {}
+[42.869313] (-) TimerEvent: {}
+[42.971118] (-) TimerEvent: {}
+[43.071918] (-) TimerEvent: {}
+[43.173130] (-) TimerEvent: {}
+[43.273909] (-) TimerEvent: {}
+[43.374997] (-) TimerEvent: {}
+[43.475688] (-) TimerEvent: {}
+[43.576571] (-) TimerEvent: {}
+[43.678894] (-) TimerEvent: {}
+[43.781114] (-) TimerEvent: {}
+[43.882238] (-) TimerEvent: {}
+[43.984432] (-) TimerEvent: {}
+[44.085625] (-) TimerEvent: {}
+[44.187770] (-) TimerEvent: {}
+[44.289767] (-) TimerEvent: {}
+[44.391504] (-) TimerEvent: {}
+[44.493167] (-) TimerEvent: {}
+[44.599589] (-) TimerEvent: {}
+[44.700342] (-) TimerEvent: {}
+[44.801305] (-) TimerEvent: {}
+[44.903065] (-) TimerEvent: {}
+[45.005095] (-) TimerEvent: {}
+[45.107043] (-) TimerEvent: {}
+[45.264111] (-) TimerEvent: {}
+[45.365011] (-) TimerEvent: {}
+[45.467280] (-) TimerEvent: {}
+[45.568488] (-) TimerEvent: {}
+[45.669491] (-) TimerEvent: {}
+[45.770040] (-) TimerEvent: {}
+[45.874845] (-) TimerEvent: {}
+[45.975723] (-) TimerEvent: {}
+[45.990053] (car_model_pkg) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable controller_node\x1b[0m\n'}
+[46.076044] (-) TimerEvent: {}
+[46.176888] (-) TimerEvent: {}
+[46.278299] (-) TimerEvent: {}
+[46.379118] (-) TimerEvent: {}
+[46.482560] (-) TimerEvent: {}
+[46.584257] (-) TimerEvent: {}
+[46.685499] (-) TimerEvent: {}
+[46.786527] (-) TimerEvent: {}
+[46.887454] (-) TimerEvent: {}
+[46.989706] (-) TimerEvent: {}
+[47.091113] (-) TimerEvent: {}
+[47.193051] (-) TimerEvent: {}
+[47.294540] (-) TimerEvent: {}
+[47.396595] (-) TimerEvent: {}
+[47.497480] (-) TimerEvent: {}
+[47.598313] (-) TimerEvent: {}
+[47.698873] (-) TimerEvent: {}
+[47.799364] (-) TimerEvent: {}
+[47.829389] (car_model_pkg) StdoutLine: {'line': b'[100%] Built target controller_node\n'}
+[47.904073] (car_model_pkg) CommandEnded: {'returncode': 0}
+[47.939969] (-) TimerEvent: {}
+[47.952203] (car_model_pkg) JobProgress: {'identifier': 'car_model_pkg', 'progress': 'install'}
+[48.011571] (car_model_pkg) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/surendra/ros2_ws/src/car_model_pkg/build/car_model_pkg'], 'cwd': '/home/surendra/ros2_ws/src/car_model_pkg/build/car_model_pkg', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('SVGA_VGPU10', '0'), ('USER', 'surendra'), ('GIT_ASKPASS', '/home/surendra/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/surendra'), ('OLDPWD', '/home/surendra/ros2_ws'), ('TERM_PROGRAM_VERSION', '1.108.2'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-956f3345-befe-4468-a757-5534cac2f5ca.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/surendra/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/surendra/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/surendra/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/surendra/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'surendra'), ('NAME', 'surendra'), ('WSL_INTEROP', '/run/WSL/422_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/surendra/.local/bin:/opt/ros/humble/bin:/home/surendra/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/surendra/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/surendra/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Users/dazai/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/dazai/AppData/Local/Programs/Microsoft VS Code/bin:/home/surendra/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/surendra/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-a73a50e5b27517c7.txt'), ('LANG', 'C.UTF-8'), ('PYTHONSTARTUP', '/home/surendra/.vscode-server/data/User/workspaceStorage/6b0ee55e40be81ada2a5ac885dc4f6c7/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-e05d0a1cd4.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/surendra/ros2_ws/install/car_model_pkg:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GZ_VERSION', 'fortress'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/surendra/ros2_ws/src/car_model_pkg/build/car_model_pkg'), ('MESA_GL_VERSION_OVERRIDE', '3.3'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/surendra/ros2_ws/install/car_model_pkg:/opt/ros/humble'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up')]), 'shell': False}
+[48.030625] (car_model_pkg) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[48.032968] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/lib/car_model_pkg/car_node\n'}
+[48.038439] (car_model_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/lib/car_model_pkg/car_node" to ""\n'}
+[48.038669] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/lib/car_model_pkg/controller_node\n'}
+[48.040158] (-) TimerEvent: {}
+[48.073732] (car_model_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/lib/car_model_pkg/controller_node" to ""\n'}
+[48.076228] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg//launch\n'}
+[48.080216] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg//launch/navigation.launch.py\n'}
+[48.081316] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg//launch/gazebo.launch.py\n'}
+[48.082807] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg//config\n'}
+[48.083723] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg//config/behavior_trees\n'}
+[48.085019] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg//config/behavior_trees/navigate_w_replanning_and_recovery.xml\n'}
+[48.086293] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg//config/nav2_params.yaml\n'}
+[48.087380] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg//config/slam_toolbox.yaml\n'}
+[48.089617] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg//config/car_controllers.yaml\n'}
+[48.090588] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg//config/car.rviz\n'}
+[48.092406] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg//config/ekf.yaml\n'}
+[48.093316] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg//urdf\n'}
+[48.094214] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg//urdf/lidar.xacro\n'}
+[48.096243] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg//urdf/car.xacro\n'}
+[48.097699] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg//worlds\n'}
+[48.099324] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg//worlds/my_world.xacro\n'}
+[48.101489] (car_model_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg/config/behavior_trees\n'}
+[48.102022] (car_model_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg/config/behavior_trees/navigate_w_replanning_and_recovery.xml\n'}
+[48.103822] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/ament_index/resource_index/package_run_dependencies/car_model_pkg\n'}
+[48.105552] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/ament_index/resource_index/parent_prefix_path/car_model_pkg\n'}
+[48.107571] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg/environment/ament_prefix_path.sh\n'}
+[48.110081] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg/environment/ament_prefix_path.dsv\n'}
+[48.111278] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg/environment/path.sh\n'}
+[48.111976] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg/environment/path.dsv\n'}
+[48.112427] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg/local_setup.bash\n'}
+[48.112830] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg/local_setup.sh\n'}
+[48.114777] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg/local_setup.zsh\n'}
+[48.115219] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg/local_setup.dsv\n'}
+[48.115583] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg/package.dsv\n'}
+[48.117686] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/ament_index/resource_index/packages/car_model_pkg\n'}
+[48.120641] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg/cmake/car_model_pkgConfig.cmake\n'}
+[48.121134] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg/cmake/car_model_pkgConfig-version.cmake\n'}
+[48.122144] (car_model_pkg) StdoutLine: {'line': b'-- Installing: /home/surendra/ros2_ws/src/car_model_pkg/install/car_model_pkg/share/car_model_pkg/package.xml\n'}
+[48.126838] (car_model_pkg) CommandEnded: {'returncode': 0}
+[48.141572] (-) TimerEvent: {}
+[48.237311] (car_model_pkg) JobEnded: {'identifier': 'car_model_pkg', 'rc': 0}
+[48.245746] (-) TimerEvent: {}
+[48.245953] (-) EventReactorShutdown: {}
